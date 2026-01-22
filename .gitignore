@@ -1,0 +1,17 @@
+# Java
+target/
+*.class
+
+# Maven
+.project
+.classpath
+.settings/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+*.iml
+.idea/
